@@ -11,7 +11,7 @@ import SwiftUI
 struct DesignPatternApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainStrategy()
         }
     }
 }
